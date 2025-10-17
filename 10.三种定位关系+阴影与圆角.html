@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container1 {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            box-shadow:10px 10px 10px rgba(0,0,0,0.5);
+        }
+        .box1 {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            left:50px;
+            background-color: yellow;
+            text-align: center;
+            line-height:100px;
+        }
+
+        /*margin-left用于控制元素与相邻元素之间的间距，left用于控制元素相对于其包含块的位置*/
+        .container2 {
+            width: 200px;
+            height: 200px;
+            margin-left:150px;
+            background-color: blue;
+            position: absolute;
+        }
+        .box2 {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            top:50px;
+            background-color: green;
+        }
+
+        .container3{
+            width: 200px;
+            height: 200px;
+            margin-top:400px;
+            background-color: purple;
+        }
+        .box3 {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            position:fixed;
+            border-radius:50%;
+        }
+        p{
+            height:500px;
+        }
+    </style>
+</head>
+<body>
+    <!--相对定位：相对父级，对父级无要求-->
+    <div class="container1">
+        <div class="box1">111</div>
+    </div>
+
+    <!--绝对定位： 相对父级，对父级有要求,脱离文档流-->
+    <div class="container2">
+        <div class="box2">111</div>
+    </div>
+
+    <!--固定定位：相对于浏览器窗口，脱离文档流-->
+    <div class="container3">
+        <div class="box3">111</div>
+    </div>
+    <p>111</p>
+    <p>111</p>
+    <p>111</p>
+    <p>111</p>
+    <p>111</p>
+</body>
+</html>
